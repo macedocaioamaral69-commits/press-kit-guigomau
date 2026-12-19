@@ -216,6 +216,8 @@ main{position:relative;z-index:2}
 .release p:first-of-type{margin-top:16px}
 
 /* ---------- MUSIC ---------- */
+/* sem título "Sets": a seção encosta no texto do release */
+.music{padding-top:16px}
 /* SoundCloud and Spotify are mirror panels: same width, same height,
    headers on the same line and content bottoms flush with each other.
    Each panel is a flex column whose body stretches, so the three set
@@ -485,8 +487,7 @@ main{position:relative;z-index:2}
   </section>
 
   <!-- MUSIC -->
-  <section aria-label="Música">
-    <h2><span data-i18n="music">Sets</span><span class="dot">.</span></h2>
+  <section class="music" aria-label="Sets">
     <div class="music-grid" id="music-grid">
       <div class="panel" id="panel-sc">
         <a class="plat-head" href="https://soundcloud.com/guigomau" target="_blank" rel="noopener">
